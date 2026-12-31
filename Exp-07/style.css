@@ -1,0 +1,42 @@
+
+body {
+    margin: 8px;
+    font-family: Arial;
+    background-color: white;
+}
+
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+header span {
+    color: red;
+}
+
+.nav1 a {
+    display: inline-block;
+    background-color: lightblue;
+    color: darkblue;
+    padding: 8px;
+    margin: 3px;
+    text-decoration: none;
+}
+
+.nav2 a {
+    display: block;
+    background-color: lightgreen;
+    color: darkgreen;
+    padding: 8px;
+    margin: 3px;
+    text-decoration: none;
+    float: left;
+}
+
+.content {
+    clear: both;
+    padding: 10px;
+}

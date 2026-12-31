@@ -1,0 +1,38 @@
+
+body {
+    background-color: #f4f4f9;
+    font-family: Arial;
+    text-align: center;
+}
+
+h2 {
+    background: #222;
+    color: white;
+    padding: 15px;
+}
+
+.product {
+    background: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    background: #0066cc;
+    color: white;
+    width: 100%;
+    padding: 10px;
+    border: none;
+}
